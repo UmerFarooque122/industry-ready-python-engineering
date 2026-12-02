@@ -1,0 +1,17 @@
+print("my name is umer ")
+print("i am a student of computer science")
+print("i am learning python programming language")
+print("my goal is to become a software engineer in future")
+
+print("i want to learn python programming language because it is a very popular programming language and it is used in many fields like web development, data science, artificial intelligence, machine learning, etc.")
+print("i want to learn it beacause i love it")
+print("i wanted to learnit because i want to become a data analyst ")
+print("it was easy")
+print("it was fun   ")
+
+print("*")
+print("**")
+print("***")
+print("****")
+print("*****")
+print("******")
